@@ -1,6 +1,6 @@
 # Pulseframe Privacy Policy
 
-Last updated: 17 October 2026
+Last updated: 28 November 2026
 
 Pulseframe turns your music into beat-reactive videos. It is built to work on your phone, and it does not collect personal data about you. This policy explains exactly what the app touches and why.
 
@@ -18,15 +18,15 @@ Pulseframe has no account sign-up, no advertising, and no analytics or tracking 
 
 ## Purchases
 
-Pulseframe Pro is bought through Google Play. Google handles the payment and your payment details. The app receives only a confirmation of what you've bought, so it can unlock Pro features. Google's handling of your data is covered by the [Google Privacy Policy](https://policies.google.com/privacy).
+Pulseframe is currently free. There are no purchases, subscriptions or ads, and the app does not process payments.
 
 ## Third parties
 
-The only third party involved is Google Play, for purchases and for delivering the app. No other companies receive data from Pulseframe.
+The only third party involved is Google Play, for delivering the app. No other companies receive data from Pulseframe.
 
 ## Data retention and deletion
 
-Everything Pulseframe stores is on your device. You can delete projects and designs in the app. Clearing the app's storage or uninstalling it removes all of its data. Videos you exported stay where you saved them until you delete them. You can manage or cancel subscriptions in Google Play.
+Everything Pulseframe stores is on your device. You can delete projects and designs in the app. Clearing the app's storage or uninstalling it removes all of its data. Videos you exported stay where you saved them until you delete them.
 
 ## Children's privacy
 
@@ -42,5 +42,4 @@ If this policy changes, we will update the date above and post the new version i
 
 ## Contact
 
-Pliny
-TODO: add a contact email before submitting to Google Play
+Contact: Stephen McQuade, pulseframe.app@gmail.com
