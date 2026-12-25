@@ -1,6 +1,6 @@
 # Pulseframe Privacy Policy
 
-Last updated: 24 December 2026
+Last updated: 25 December 2026
 
 Pulseframe turns your music into beat-reactive videos. It is built to work on your phone, and it does not collect personal data about you. This policy explains exactly what the app touches and why.
 
@@ -15,16 +15,16 @@ Pulseframe turns your music into beat-reactive videos. It is built to work on yo
 
 ## Internet access
 
-Pulseframe includes the Android internet permission and the network-state permission, which are added by Google libraries the app uses. Pulseframe does not upload your songs, pictures, videos, microphone audio, designs or crash reports. The only online service Pulseframe uses is Google Play Billing, described below. If your phone is offline, you can keep making and exporting videos; only buying, restoring or checking a Pro subscription needs a connection.
+Pulseframe includes the Android internet permission and the network-state permission, which are added by Google libraries the app uses. Pulseframe does not upload your songs, pictures, videos, microphone audio, designs or crash reports. Pulseframe is currently free, with no active purchases. If your phone is offline, you can keep making and exporting videos; once Pulseframe Pro launches, only buying, restoring or checking a Pro subscription will need a connection.
 
 ## Purchases and subscriptions
 
-Pulseframe is free to download and use, and has an optional paid upgrade, **Pulseframe Pro**. Pro is a monthly auto-renewing subscription bought through Google Play Billing, with a 3-day free trial for eligible new subscribers.
+Pulseframe is currently free to download and use, with no active purchases right now. An optional paid upgrade, **Pulseframe Pro**, is coming soon. Once launched, Pro will be a monthly auto-renewing subscription bought through Google Play Billing, with a 3-day free trial for eligible new subscribers.
 
-- **Google handles the payment.** Purchases and payment details are handled entirely by Google Play. Pulseframe never sees or stores your card or payment details.
-- **What Pulseframe receives.** To know whether Pro is active, Pulseframe asks Google Play, through Google Play Billing on your device, whether your Google account has an active Pro subscription. It keeps the result (Pro or free, and when it was last checked) in the app's own storage on your device, so Pro keeps working for up to 3 days if you open the app offline. After that, the app treats you as a free user until Google Play can be checked again.
-- **No Pulseframe account.** There is no sign-up. Your subscription is tied to your Google account by Google Play.
-- **Managing and cancelling.** You can restore a subscription, or manage or cancel it, from Settings in the app, which opens Google Play's subscription page. How Google handles purchase information is described in [Google's Privacy Policy](https://policies.google.com/privacy).
+- **Google handles the payment.** When Pro launches, Google will handle the payment. Purchases and payment details will be handled entirely by Google Play. Pulseframe will never see or store your card or payment details.
+- **What Pulseframe will receive.** When Pro launches, to know whether Pro is active, Pulseframe will ask Google Play, through Google Play Billing on your device, whether your Google account has an active Pro subscription. It will keep the result (Pro or free, and when it was last checked) in the app's own storage on your device, so Pro will keep working for up to 3 days if you open the app offline. After that, the app will treat you as a free user until Google Play can be checked again.
+- **No Pulseframe account.** There is no sign-up. Once Pro launches, your subscription will be tied to your Google account by Google Play.
+- **Managing and cancelling.** When Pro launches, you will be able to restore a subscription, or manage or cancel it, from Settings in the app, which will open Google Play's subscription page. How Google handles purchase information is described in [Google's Privacy Policy](https://policies.google.com/privacy).
 
 ## What we don't collect
 
@@ -32,11 +32,11 @@ Pulseframe has no account sign-up, no advertising, and no analytics or tracking 
 
 ## Third parties
 
-The only third party involved is Google Play, for delivering the app and for handling Pro subscriptions and payments. No other companies receive data from Pulseframe.
+The only third party involved is Google Play, for delivering the app, and for handling Pro subscriptions and payments once Pulseframe Pro launches. No other companies receive data from Pulseframe.
 
 ## Data retention and deletion
 
-Everything Pulseframe stores is on your device. You can delete projects, designs and saved backgrounds in the app. Clearing the app's storage or uninstalling it removes all of its data. Videos you exported stay where you saved them until you delete them. Cancelling Pro does not delete anything on your device. Records of your purchases are kept by Google under Google's own policies. Android's own device backup is switched on for Pulseframe, so Android may include the app's data in your own Google device backup, depending on your phone's backup settings.
+Everything Pulseframe stores is on your device. You can delete projects, designs and saved backgrounds in the app. Clearing the app's storage or uninstalling it removes all of its data. Videos you exported stay where you saved them until you delete them. Once Pro launches, cancelling Pro will not delete anything on your device. Records of your purchases are kept by Google under Google's own policies. Android's own device backup is switched on for Pulseframe, so Android may include the app's data in your own Google device backup, depending on your phone's backup settings.
 
 ## Children's privacy
 
@@ -44,7 +44,7 @@ Pulseframe is not directed at children under 13, and it does not knowingly colle
 
 ## Your rights
 
-Because we don't collect or hold personal data about you, there is usually nothing for us to access, correct, or delete. If you've shared a crash report with us and want it deleted, contact us and we will delete it. For questions about a Google Play purchase or subscription, you can also contact Google Play support.
+Because we don't collect or hold personal data about you, there is usually nothing for us to access, correct, or delete. If you've shared a crash report with us and want it deleted, contact us and we will delete it. For questions about a Google Play purchase or subscription once Pro launches, you can also contact Google Play support.
 
 ## Changes to this policy
 
